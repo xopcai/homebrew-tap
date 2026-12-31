@@ -1,9 +1,9 @@
 cask "xopc" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.612"
-  sha256 arm:   "1b02a74cac9a99178cd2cb78c9d702d442fc95d9051416e6673c743ba19decf7",
-         intel: "f0bdde7ae386b958e98b3ecee92dec3ce10975861349d2df63dbeeaae9ae04fa"
+  version "0.0.614"
+  sha256 arm:   "a83e9fb8470c38b21e4c0807386c3b544144a701dbd66b4c2236c340613a298c",
+         intel: "9a2e0ad09d5fb515cd16e075e99b73ab82600a8c9522e8721fe14951c2cab547"
 
   url "https://github.com/xopcai/xopc/releases/download/v#{version}/xopc-#{version}-#{arch}.dmg"
   name "xopc"
