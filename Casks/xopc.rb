@@ -1,13 +1,13 @@
 cask "xopc" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.617"
-  sha256 arm:   "cb484d577772fa262d567afbac286e0d159d1fc75e95a0e6f2d5f78f6461787e",
-         intel: "df5d4557c1084fda0dabd0da6f7675b4972bac9d0b5de68a1cf50e3f37b652f8"
+  version "0.1.0"
+  sha256 arm:   "0eb25fcfba863ea373f0e8d25763f52f33c04b94f4beb301ce355fa44db32178",
+         intel: "cc5c7e74948d41b4ac740d8d1bfacbaa108e99e4dc7ce9870c6b66f12fd224b1"
 
   url "https://github.com/xopcai/xopc/releases/download/v#{version}/xopc-#{version}-#{arch}.dmg"
   name "xopc"
-  desc "Open-source, local-first personal AI agent for work and everyday life"
+  desc "Open-source, local-first AI agent for work and everyday life"
   homepage "https://xopc.ai/"
 
   livecheck do
